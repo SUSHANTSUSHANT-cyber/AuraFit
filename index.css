@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #09090b;
+    color: #f4f4f5;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Yellow & Black Theme Styles */
+@keyframes wavePulse {
+  0%, 100% {
+    height: 8px;
+    opacity: 0.4;
+  }
+  50% {
+    height: 38px;
+    opacity: 1;
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(250, 204, 21, 0.25), 0 0 30px rgba(250, 204, 21, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(250, 204, 21, 0.6), 0 0 60px rgba(250, 204, 21, 0.25);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes scanline {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 100%;
+  }
+}
+
+.animate-wave-1 { animation: wavePulse 1.2s ease-in-out infinite 0.1s; }
+.animate-wave-2 { animation: wavePulse 1.2s ease-in-out infinite 0.25s; }
+.animate-wave-3 { animation: wavePulse 1.2s ease-in-out infinite 0.4s; }
+.animate-wave-4 { animation: wavePulse 1.2s ease-in-out infinite 0.55s; }
+.animate-wave-5 { animation: wavePulse 1.2s ease-in-out infinite 0.7s; }
+.animate-wave-6 { animation: wavePulse 1.2s ease-in-out infinite 0.85s; }
+.animate-wave-7 { animation: wavePulse 1.2s ease-in-out infinite 1.0s; }
+
+.animate-glow-yellow {
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #121215;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #eab308;
+}

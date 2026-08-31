@@ -1,0 +1,10 @@
+{
+  "name": "AuraFit - Voice Diet & Workout Coach",
+  "description": "Voice-driven fitness assistant for generating custom diet charts, simplifying nutrition & diets, and delivering step-by-step voiced workout instructions with interactive timers.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
